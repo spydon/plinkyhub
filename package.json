@@ -3,9 +3,9 @@
   "private": true,
   "description": "Pins the Supabase CLI used to generate lib/supabase_schema.g.dart.",
   "scripts": {
-    "generate-types": "supabase gen types --lang dart --local --schema public > lib/supabase_schema.g.dart"
+    "generate-types": "supabase gen types --lang dart --schema public > lib/supabase_schema.g.dart"
   },
   "devDependencies": {
-    "supabase": "2.122.0"
+    "supabase": "3.6.0"
   }
 }

@@ -89,23 +89,12 @@ class SavedPacksNotifier
     }
   }
 
-  Future<void> updatePack(
-    String id, {
-    String? name,
-    String? description,
-    bool? isPublic,
-  }) async {
+  Future<void> updatePack(String id, {required bool isPublic}) async {
     setLoading();
     try {
       await supabase
           .table(Packs.table)
-          .update(
-            PacksUpdate(
-              name: name,
-              description: description,
-              isPublic: isPublic,
-            ),
-          )
+          .update(PacksUpdate(isPublic: isPublic))
           .where(Packs.id.eq(id));
       await refreshAll();
     } on Exception catch (error) {
@@ -166,7 +155,8 @@ class SavedPacksNotifier
               isPublic: isPublic,
               wavetableId: wavetableId,
               youtubeUrl: youtubeUrl,
-            ).setContentHashToNull(),
+              contentHash: null,
+            ),
           )
           .where(Packs.id.eq(id));
       await supabase

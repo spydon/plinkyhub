@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'midi_state.dart';
@@ -9,6 +9,7 @@ part of 'midi_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -25,16 +26,21 @@ $MidiStateCopyWith<MidiState> get copyWith => _$MidiStateCopyWithImpl<MidiState>
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is MidiState&&(identical(other.isConnected, isConnected) || other.isConnected == isConnected)&&const DeepCollectionEquality().equals(other.activeNotes, activeNotes)&&const DeepCollectionEquality().equals(other.outputs, outputs)&&(identical(other.selectedOutputId, selectedOutputId) || other.selectedOutputId == selectedOutputId));
+  final _this = this as MidiState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is MidiState&&(identical(other.isConnected, _this.isConnected) || other.isConnected == _this.isConnected)&&const DeepCollectionEquality().equals(other.activeNotes, _this.activeNotes)&&const DeepCollectionEquality().equals(other.outputs, _this.outputs)&&(identical(other.selectedOutputId, _this.selectedOutputId) || other.selectedOutputId == _this.selectedOutputId));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,isConnected,const DeepCollectionEquality().hash(activeNotes),const DeepCollectionEquality().hash(outputs),selectedOutputId);
+int get hashCode {
+  final _this = this as MidiState;
+  return Object.hash(runtimeType,_this.isConnected,const DeepCollectionEquality().hash(_this.activeNotes),const DeepCollectionEquality().hash(_this.outputs),_this.selectedOutputId);
+}
 
 @override
 String toString() {
-  return 'MidiState(isConnected: $isConnected, activeNotes: $activeNotes, outputs: $outputs, selectedOutputId: $selectedOutputId)';
+  final _this = this as MidiState;
+  return 'MidiState(isConnected: ${_this.isConnected}, activeNotes: ${_this.activeNotes}, outputs: ${_this.outputs}, selectedOutputId: ${_this.selectedOutputId})';
 }
 
 
@@ -63,7 +69,7 @@ class _$MidiStateCopyWithImpl<$Res>
 /// Create a copy of MidiState
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? isConnected = null,Object? activeNotes = null,Object? outputs = null,Object? selectedOutputId = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(MidiState(
 isConnected: null == isConnected ? _self.isConnected : isConnected // ignore: cast_nullable_to_non_nullable
 as bool,activeNotes: null == activeNotes ? _self.activeNotes : activeNotes // ignore: cast_nullable_to_non_nullable
 as Set<int>,outputs: null == outputs ? _self.outputs : outputs // ignore: cast_nullable_to_non_nullable
@@ -209,7 +215,7 @@ return $default(_that.isConnected,_that.activeNotes,_that.outputs,_that.selected
 
 
 class _MidiState implements MidiState {
-  const _MidiState({this.isConnected = false, final  Set<int> activeNotes = const {}, final  List<MidiOutputPort> outputs = const [], this.selectedOutputId}): _activeNotes = activeNotes,_outputs = outputs;
+  const _MidiState({this.isConnected = false,  Set<int> activeNotes = const {},  List<MidiOutputPort> outputs = const [], this.selectedOutputId}): _activeNotes = activeNotes,_outputs = outputs;
   
 
 @override@JsonKey() final  bool isConnected;
@@ -239,16 +245,18 @@ _$MidiStateCopyWith<_MidiState> get copyWith => __$MidiStateCopyWithImpl<_MidiSt
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _MidiState&&(identical(other.isConnected, isConnected) || other.isConnected == isConnected)&&const DeepCollectionEquality().equals(other._activeNotes, _activeNotes)&&const DeepCollectionEquality().equals(other._outputs, _outputs)&&(identical(other.selectedOutputId, selectedOutputId) || other.selectedOutputId == selectedOutputId));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _MidiState&&(identical(other.isConnected, isConnected) || other.isConnected == isConnected)&&const DeepCollectionEquality().equals(other.activeNotes, _activeNotes)&&const DeepCollectionEquality().equals(other.outputs, _outputs)&&(identical(other.selectedOutputId, selectedOutputId) || other.selectedOutputId == selectedOutputId));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,isConnected,const DeepCollectionEquality().hash(_activeNotes),const DeepCollectionEquality().hash(_outputs),selectedOutputId);
+int get hashCode {
+    return Object.hash(runtimeType,isConnected,const DeepCollectionEquality().hash(_activeNotes),const DeepCollectionEquality().hash(_outputs),selectedOutputId);
+}
 
 @override
 String toString() {
-  return 'MidiState(isConnected: $isConnected, activeNotes: $activeNotes, outputs: $outputs, selectedOutputId: $selectedOutputId)';
+    return 'MidiState(isConnected: $isConnected, activeNotes: $activeNotes, outputs: $outputs, selectedOutputId: $selectedOutputId)';
 }
 
 

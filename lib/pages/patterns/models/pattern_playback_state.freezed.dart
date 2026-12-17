@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'pattern_playback_state.dart';
@@ -9,6 +9,7 @@ part of 'pattern_playback_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -25,16 +26,21 @@ $PatternPlaybackStateCopyWith<PatternPlaybackState> get copyWith => _$PatternPla
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PatternPlaybackState&&(identical(other.isPlaying, isPlaying) || other.isPlaying == isPlaying)&&(identical(other.currentPatternId, currentPatternId) || other.currentPatternId == currentPatternId)&&(identical(other.currentStep, currentStep) || other.currentStep == currentStep)&&(identical(other.presetSlot, presetSlot) || other.presetSlot == presetSlot)&&(identical(other.beatsPerMinute, beatsPerMinute) || other.beatsPerMinute == beatsPerMinute));
+  final _this = this as PatternPlaybackState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PatternPlaybackState&&(identical(other.isPlaying, _this.isPlaying) || other.isPlaying == _this.isPlaying)&&(identical(other.currentPatternId, _this.currentPatternId) || other.currentPatternId == _this.currentPatternId)&&(identical(other.currentStep, _this.currentStep) || other.currentStep == _this.currentStep)&&(identical(other.presetSlot, _this.presetSlot) || other.presetSlot == _this.presetSlot)&&(identical(other.beatsPerMinute, _this.beatsPerMinute) || other.beatsPerMinute == _this.beatsPerMinute));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,isPlaying,currentPatternId,currentStep,presetSlot,beatsPerMinute);
+int get hashCode {
+  final _this = this as PatternPlaybackState;
+  return Object.hash(runtimeType,_this.isPlaying,_this.currentPatternId,_this.currentStep,_this.presetSlot,_this.beatsPerMinute);
+}
 
 @override
 String toString() {
-  return 'PatternPlaybackState(isPlaying: $isPlaying, currentPatternId: $currentPatternId, currentStep: $currentStep, presetSlot: $presetSlot, beatsPerMinute: $beatsPerMinute)';
+  final _this = this as PatternPlaybackState;
+  return 'PatternPlaybackState(isPlaying: ${_this.isPlaying}, currentPatternId: ${_this.currentPatternId}, currentStep: ${_this.currentStep}, presetSlot: ${_this.presetSlot}, beatsPerMinute: ${_this.beatsPerMinute})';
 }
 
 
@@ -63,7 +69,7 @@ class _$PatternPlaybackStateCopyWithImpl<$Res>
 /// Create a copy of PatternPlaybackState
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? isPlaying = null,Object? currentPatternId = freezed,Object? currentStep = null,Object? presetSlot = freezed,Object? beatsPerMinute = null,}) {
-  return _then(_self.copyWith(
+  return _then(PatternPlaybackState(
 isPlaying: null == isPlaying ? _self.isPlaying : isPlaying // ignore: cast_nullable_to_non_nullable
 as bool,currentPatternId: freezed == currentPatternId ? _self.currentPatternId : currentPatternId // ignore: cast_nullable_to_non_nullable
 as String?,currentStep: null == currentStep ? _self.currentStep : currentStep // ignore: cast_nullable_to_non_nullable
@@ -229,16 +235,18 @@ _$PatternPlaybackStateCopyWith<_PatternPlaybackState> get copyWith => __$Pattern
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PatternPlaybackState&&(identical(other.isPlaying, isPlaying) || other.isPlaying == isPlaying)&&(identical(other.currentPatternId, currentPatternId) || other.currentPatternId == currentPatternId)&&(identical(other.currentStep, currentStep) || other.currentStep == currentStep)&&(identical(other.presetSlot, presetSlot) || other.presetSlot == presetSlot)&&(identical(other.beatsPerMinute, beatsPerMinute) || other.beatsPerMinute == beatsPerMinute));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PatternPlaybackState&&(identical(other.isPlaying, isPlaying) || other.isPlaying == isPlaying)&&(identical(other.currentPatternId, currentPatternId) || other.currentPatternId == currentPatternId)&&(identical(other.currentStep, currentStep) || other.currentStep == currentStep)&&(identical(other.presetSlot, presetSlot) || other.presetSlot == presetSlot)&&(identical(other.beatsPerMinute, beatsPerMinute) || other.beatsPerMinute == beatsPerMinute));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,isPlaying,currentPatternId,currentStep,presetSlot,beatsPerMinute);
+int get hashCode {
+    return Object.hash(runtimeType,isPlaying,currentPatternId,currentStep,presetSlot,beatsPerMinute);
+}
 
 @override
 String toString() {
-  return 'PatternPlaybackState(isPlaying: $isPlaying, currentPatternId: $currentPatternId, currentStep: $currentStep, presetSlot: $presetSlot, beatsPerMinute: $beatsPerMinute)';
+    return 'PatternPlaybackState(isPlaying: $isPlaying, currentPatternId: $currentPatternId, currentStep: $currentStep, presetSlot: $presetSlot, beatsPerMinute: $beatsPerMinute)';
 }
 
 

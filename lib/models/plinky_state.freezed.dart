@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'plinky_state.dart';
@@ -9,6 +9,7 @@ part of 'plinky_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -29,16 +30,21 @@ $PlinkyStateCopyWith<PlinkyState> get copyWith => _$PlinkyStateCopyWithImpl<Plin
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PlinkyState&&(identical(other.connectionState, connectionState) || other.connectionState == connectionState)&&(identical(other.preset, preset) || other.preset == preset)&&(identical(other.presetNumber, presetNumber) || other.presetNumber == presetNumber)&&(identical(other.errorMessage, errorMessage) || other.errorMessage == errorMessage)&&(identical(other.sourcePresetId, sourcePresetId) || other.sourcePresetId == sourcePresetId)&&(identical(other.sourceSampleId, sourceSampleId) || other.sourceSampleId == sourceSampleId));
+  final _this = this as PlinkyState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PlinkyState&&(identical(other.connectionState, _this.connectionState) || other.connectionState == _this.connectionState)&&(identical(other.preset, _this.preset) || other.preset == _this.preset)&&(identical(other.presetNumber, _this.presetNumber) || other.presetNumber == _this.presetNumber)&&(identical(other.errorMessage, _this.errorMessage) || other.errorMessage == _this.errorMessage)&&(identical(other.sourcePresetId, _this.sourcePresetId) || other.sourcePresetId == _this.sourcePresetId)&&(identical(other.sourceSampleId, _this.sourceSampleId) || other.sourceSampleId == _this.sourceSampleId));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,connectionState,preset,presetNumber,errorMessage,sourcePresetId,sourceSampleId);
+int get hashCode {
+  final _this = this as PlinkyState;
+  return Object.hash(runtimeType,_this.connectionState,_this.preset,_this.presetNumber,_this.errorMessage,_this.sourcePresetId,_this.sourceSampleId);
+}
 
 @override
 String toString() {
-  return 'PlinkyState(connectionState: $connectionState, preset: $preset, presetNumber: $presetNumber, errorMessage: $errorMessage, sourcePresetId: $sourcePresetId, sourceSampleId: $sourceSampleId)';
+  final _this = this as PlinkyState;
+  return 'PlinkyState(connectionState: ${_this.connectionState}, preset: ${_this.preset}, presetNumber: ${_this.presetNumber}, errorMessage: ${_this.errorMessage}, sourcePresetId: ${_this.sourcePresetId}, sourceSampleId: ${_this.sourceSampleId})';
 }
 
 
@@ -67,7 +73,7 @@ class _$PlinkyStateCopyWithImpl<$Res>
 /// Create a copy of PlinkyState
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? connectionState = null,Object? preset = freezed,Object? presetNumber = null,Object? errorMessage = freezed,Object? sourcePresetId = freezed,Object? sourceSampleId = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(PlinkyState(
 connectionState: null == connectionState ? _self.connectionState : connectionState // ignore: cast_nullable_to_non_nullable
 as PlinkyConnectionState,preset: freezed == preset ? _self.preset : preset // ignore: cast_nullable_to_non_nullable
 as Preset?,presetNumber: null == presetNumber ? _self.presetNumber : presetNumber // ignore: cast_nullable_to_non_nullable
@@ -239,16 +245,18 @@ _$PlinkyStateCopyWith<_PlinkyState> get copyWith => __$PlinkyStateCopyWithImpl<_
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PlinkyState&&(identical(other.connectionState, connectionState) || other.connectionState == connectionState)&&(identical(other.preset, preset) || other.preset == preset)&&(identical(other.presetNumber, presetNumber) || other.presetNumber == presetNumber)&&(identical(other.errorMessage, errorMessage) || other.errorMessage == errorMessage)&&(identical(other.sourcePresetId, sourcePresetId) || other.sourcePresetId == sourcePresetId)&&(identical(other.sourceSampleId, sourceSampleId) || other.sourceSampleId == sourceSampleId));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PlinkyState&&(identical(other.connectionState, connectionState) || other.connectionState == connectionState)&&(identical(other.preset, preset) || other.preset == preset)&&(identical(other.presetNumber, presetNumber) || other.presetNumber == presetNumber)&&(identical(other.errorMessage, errorMessage) || other.errorMessage == errorMessage)&&(identical(other.sourcePresetId, sourcePresetId) || other.sourcePresetId == sourcePresetId)&&(identical(other.sourceSampleId, sourceSampleId) || other.sourceSampleId == sourceSampleId));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,connectionState,preset,presetNumber,errorMessage,sourcePresetId,sourceSampleId);
+int get hashCode {
+    return Object.hash(runtimeType,connectionState,preset,presetNumber,errorMessage,sourcePresetId,sourceSampleId);
+}
 
 @override
 String toString() {
-  return 'PlinkyState(connectionState: $connectionState, preset: $preset, presetNumber: $presetNumber, errorMessage: $errorMessage, sourcePresetId: $sourcePresetId, sourceSampleId: $sourceSampleId)';
+    return 'PlinkyState(connectionState: $connectionState, preset: $preset, presetNumber: $presetNumber, errorMessage: $errorMessage, sourcePresetId: $sourcePresetId, sourceSampleId: $sourceSampleId)';
 }
 
 

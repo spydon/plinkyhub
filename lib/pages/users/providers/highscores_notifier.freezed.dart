@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'highscores_notifier.dart';
@@ -9,6 +9,7 @@ part of 'highscores_notifier.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -24,23 +25,29 @@ $HighscoresStateCopyWith<HighscoresState> get copyWith => _$HighscoresStateCopyW
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+  final _this = this as HighscoresState;
   properties
     ..add(DiagnosticsProperty('type', 'HighscoresState'))
-    ..add(DiagnosticsProperty('highscores', highscores))..add(DiagnosticsProperty('isLoading', isLoading))..add(DiagnosticsProperty('hasLoaded', hasLoaded))..add(DiagnosticsProperty('errorMessage', errorMessage));
+    ..add(DiagnosticsProperty('highscores', _this.highscores))..add(DiagnosticsProperty('isLoading', _this.isLoading))..add(DiagnosticsProperty('hasLoaded', _this.hasLoaded))..add(DiagnosticsProperty('errorMessage', _this.errorMessage));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is HighscoresState&&const DeepCollectionEquality().equals(other.highscores, highscores)&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading)&&(identical(other.hasLoaded, hasLoaded) || other.hasLoaded == hasLoaded)&&(identical(other.errorMessage, errorMessage) || other.errorMessage == errorMessage));
+  final _this = this as HighscoresState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is HighscoresState&&const DeepCollectionEquality().equals(other.highscores, _this.highscores)&&(identical(other.isLoading, _this.isLoading) || other.isLoading == _this.isLoading)&&(identical(other.hasLoaded, _this.hasLoaded) || other.hasLoaded == _this.hasLoaded)&&(identical(other.errorMessage, _this.errorMessage) || other.errorMessage == _this.errorMessage));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(highscores),isLoading,hasLoaded,errorMessage);
+int get hashCode {
+  final _this = this as HighscoresState;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.highscores),_this.isLoading,_this.hasLoaded,_this.errorMessage);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'HighscoresState(highscores: $highscores, isLoading: $isLoading, hasLoaded: $hasLoaded, errorMessage: $errorMessage)';
+  final _this = this as HighscoresState;
+  return 'HighscoresState(highscores: ${_this.highscores}, isLoading: ${_this.isLoading}, hasLoaded: ${_this.hasLoaded}, errorMessage: ${_this.errorMessage})';
 }
 
 
@@ -69,7 +76,7 @@ class _$HighscoresStateCopyWithImpl<$Res>
 /// Create a copy of HighscoresState
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? highscores = null,Object? isLoading = null,Object? hasLoaded = null,Object? errorMessage = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(HighscoresState(
 highscores: null == highscores ? _self.highscores : highscores // ignore: cast_nullable_to_non_nullable
 as List<UserHighscore>,isLoading: null == isLoading ? _self.isLoading : isLoading // ignore: cast_nullable_to_non_nullable
 as bool,hasLoaded: null == hasLoaded ? _self.hasLoaded : hasLoaded // ignore: cast_nullable_to_non_nullable
@@ -215,7 +222,7 @@ return $default(_that.highscores,_that.isLoading,_that.hasLoaded,_that.errorMess
 
 
 class _HighscoresState with DiagnosticableTreeMixin implements HighscoresState {
-  const _HighscoresState({final  List<UserHighscore> highscores = const [], this.isLoading = false, this.hasLoaded = false, this.errorMessage}): _highscores = highscores;
+  const _HighscoresState({ List<UserHighscore> highscores = const [], this.isLoading = false, this.hasLoaded = false, this.errorMessage}): _highscores = highscores;
   
 
  final  List<UserHighscore> _highscores;
@@ -238,23 +245,25 @@ _$HighscoresStateCopyWith<_HighscoresState> get copyWith => __$HighscoresStateCo
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'HighscoresState'))
     ..add(DiagnosticsProperty('highscores', highscores))..add(DiagnosticsProperty('isLoading', isLoading))..add(DiagnosticsProperty('hasLoaded', hasLoaded))..add(DiagnosticsProperty('errorMessage', errorMessage));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _HighscoresState&&const DeepCollectionEquality().equals(other._highscores, _highscores)&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading)&&(identical(other.hasLoaded, hasLoaded) || other.hasLoaded == hasLoaded)&&(identical(other.errorMessage, errorMessage) || other.errorMessage == errorMessage));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _HighscoresState&&const DeepCollectionEquality().equals(other.highscores, _highscores)&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading)&&(identical(other.hasLoaded, hasLoaded) || other.hasLoaded == hasLoaded)&&(identical(other.errorMessage, errorMessage) || other.errorMessage == errorMessage));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_highscores),isLoading,hasLoaded,errorMessage);
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_highscores),isLoading,hasLoaded,errorMessage);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'HighscoresState(highscores: $highscores, isLoading: $isLoading, hasLoaded: $hasLoaded, errorMessage: $errorMessage)';
+    return 'HighscoresState(highscores: $highscores, isLoading: $isLoading, hasLoaded: $hasLoaded, errorMessage: $errorMessage)';
 }
 
 
@@ -308,23 +317,29 @@ $UserHighscoreCopyWith<UserHighscore> get copyWith => _$UserHighscoreCopyWithImp
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+  final _this = this as UserHighscore;
   properties
     ..add(DiagnosticsProperty('type', 'UserHighscore'))
-    ..add(DiagnosticsProperty('userId', userId))..add(DiagnosticsProperty('username', username))..add(DiagnosticsProperty('totalStars', totalStars))..add(DiagnosticsProperty('totalUploads', totalUploads));
+    ..add(DiagnosticsProperty('userId', _this.userId))..add(DiagnosticsProperty('username', _this.username))..add(DiagnosticsProperty('totalStars', _this.totalStars))..add(DiagnosticsProperty('totalUploads', _this.totalUploads));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UserHighscore&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.username, username) || other.username == username)&&(identical(other.totalStars, totalStars) || other.totalStars == totalStars)&&(identical(other.totalUploads, totalUploads) || other.totalUploads == totalUploads));
+  final _this = this as UserHighscore;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UserHighscore&&(identical(other.userId, _this.userId) || other.userId == _this.userId)&&(identical(other.username, _this.username) || other.username == _this.username)&&(identical(other.totalStars, _this.totalStars) || other.totalStars == _this.totalStars)&&(identical(other.totalUploads, _this.totalUploads) || other.totalUploads == _this.totalUploads));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,userId,username,totalStars,totalUploads);
+int get hashCode {
+  final _this = this as UserHighscore;
+  return Object.hash(runtimeType,_this.userId,_this.username,_this.totalStars,_this.totalUploads);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'UserHighscore(userId: $userId, username: $username, totalStars: $totalStars, totalUploads: $totalUploads)';
+  final _this = this as UserHighscore;
+  return 'UserHighscore(userId: ${_this.userId}, username: ${_this.username}, totalStars: ${_this.totalStars}, totalUploads: ${_this.totalUploads})';
 }
 
 
@@ -353,7 +368,7 @@ class _$UserHighscoreCopyWithImpl<$Res>
 /// Create a copy of UserHighscore
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? userId = null,Object? username = null,Object? totalStars = null,Object? totalUploads = null,}) {
-  return _then(_self.copyWith(
+  return _then(UserHighscore(
 userId: null == userId ? _self.userId : userId // ignore: cast_nullable_to_non_nullable
 as String,username: null == username ? _self.username : username // ignore: cast_nullable_to_non_nullable
 as String,totalStars: null == totalStars ? _self.totalStars : totalStars // ignore: cast_nullable_to_non_nullable
@@ -516,23 +531,25 @@ _$UserHighscoreCopyWith<_UserHighscore> get copyWith => __$UserHighscoreCopyWith
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'UserHighscore'))
     ..add(DiagnosticsProperty('userId', userId))..add(DiagnosticsProperty('username', username))..add(DiagnosticsProperty('totalStars', totalStars))..add(DiagnosticsProperty('totalUploads', totalUploads));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UserHighscore&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.username, username) || other.username == username)&&(identical(other.totalStars, totalStars) || other.totalStars == totalStars)&&(identical(other.totalUploads, totalUploads) || other.totalUploads == totalUploads));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UserHighscore&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.username, username) || other.username == username)&&(identical(other.totalStars, totalStars) || other.totalStars == totalStars)&&(identical(other.totalUploads, totalUploads) || other.totalUploads == totalUploads));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,userId,username,totalStars,totalUploads);
+int get hashCode {
+    return Object.hash(runtimeType,userId,username,totalStars,totalUploads);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'UserHighscore(userId: $userId, username: $username, totalStars: $totalStars, totalUploads: $totalUploads)';
+    return 'UserHighscore(userId: $userId, username: $username, totalStars: $totalStars, totalUploads: $totalUploads)';
 }
 
 

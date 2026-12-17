@@ -9,12 +9,15 @@ import 'package:plinkyhub/widgets/plinky_button.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 enum ReportReason {
-  copyrightInfringement('copyright_infringement', 'Copyright infringement'),
-  other('other', 'Other');
+  copyrightInfringement(
+    ReportsReason.copyrightInfringement,
+    'Copyright infringement',
+  ),
+  other(ReportsReason.other, 'Other');
 
   const ReportReason(this.value, this.label);
 
-  final String value;
+  final ReportsReason value;
   final String label;
 }
 

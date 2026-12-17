@@ -116,7 +116,7 @@ class SavedPresetsNotifier
       );
       await supabase
           .table(Presets.table)
-          .update(sampleId == null ? update.setSampleIdToNull() : update)
+          .update(update)
           .where(Presets.id.eq(id));
       await refreshAll();
     } on Exception catch (error) {
@@ -124,29 +124,12 @@ class SavedPresetsNotifier
     }
   }
 
-  Future<void> updatePreset(
-    String id, {
-    String? description,
-    bool? isPublic,
-    String? youtubeUrl,
-    String? sampleId,
-    bool clearSample = false,
-  }) async {
+  Future<void> updatePreset(String id, {required bool isPublic}) async {
     setLoading();
     try {
-      final update = PresetsUpdate(
-        description: description,
-        isPublic: isPublic,
-        youtubeUrl: youtubeUrl,
-        sampleId: sampleId,
-      );
       await supabase
           .table(Presets.table)
-          .update(
-            sampleId == null && clearSample
-                ? update.setSampleIdToNull()
-                : update,
-          )
+          .update(PresetsUpdate(isPublic: isPublic))
           .where(Presets.id.eq(id));
       await refreshAll();
     } on Exception catch (error) {
