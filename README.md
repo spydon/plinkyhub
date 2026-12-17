@@ -48,7 +48,7 @@ If you run into any problems or have feature requests, you can:
 
 ## Tech stack
 
-- **Flutter Web** (Flutter SDK 3.41.4 or newer) compiled to **WebAssembly**
+- **Flutter Web** (Flutter SDK 3.47.0 or newer) compiled to **WebAssembly**
   (`--wasm`) for near-native performance in the browser.
 - **Riverpod** for state management and **go_router** for routing.
 - **Supabase** (Postgres, Auth, Storage, Row-Level Security) as the backend,
@@ -66,7 +66,7 @@ If you run into any problems or have feature requests, you can:
 
 ### Prerequisites
 
-- Flutter SDK 3.41.4 or newer
+- Flutter SDK 3.47.0 or newer
 - A Chromium-based browser (WebUSB and WebAssembly are required)
 - [Supabase CLI](https://supabase.com/docs/guides/local-development) if you
   want to run the backend locally
@@ -165,10 +165,10 @@ npm install
 npm run generate-types
 ```
 
-`package.json` pins the Supabase CLI to a version whose Dart generator also
-emits the typed RPC methods (`client.rpc.getUserHighscores()` and so on). An
-older global `supabase` CLI generates the tables but leaves out the RPC
-methods.
+`package.json` pins the Supabase CLI to 3.x, which runs the
+`supabase_typegen` dev dependency from `pubspec.yaml`, so bumping that
+dependency is what updates the generator. A 2.x CLI ships its own older
+generator instead.
 
 
 ### Building for production

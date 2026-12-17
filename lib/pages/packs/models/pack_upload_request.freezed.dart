@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'pack_upload_request.dart';
@@ -9,6 +9,7 @@ part of 'pack_upload_request.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -27,16 +28,21 @@ $PackUploadRequestCopyWith<PackUploadRequest> get copyWith => _$PackUploadReques
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackUploadRequest&&(identical(other.packData, packData) || other.packData == packData)&&const DeepCollectionEquality().equals(other.samplesData, samplesData)&&const DeepCollectionEquality().equals(other.presetsData, presetsData)&&(identical(other.wavetableData, wavetableData) || other.wavetableData == wavetableData)&&const DeepCollectionEquality().equals(other.patternsData, patternsData)&&const DeepCollectionEquality().equals(other.packSlotsData, packSlotsData));
+  final _this = this as PackUploadRequest;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackUploadRequest&&(identical(other.packData, _this.packData) || other.packData == _this.packData)&&const DeepCollectionEquality().equals(other.samplesData, _this.samplesData)&&const DeepCollectionEquality().equals(other.presetsData, _this.presetsData)&&(identical(other.wavetableData, _this.wavetableData) || other.wavetableData == _this.wavetableData)&&const DeepCollectionEquality().equals(other.patternsData, _this.patternsData)&&const DeepCollectionEquality().equals(other.packSlotsData, _this.packSlotsData));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,packData,const DeepCollectionEquality().hash(samplesData),const DeepCollectionEquality().hash(presetsData),wavetableData,const DeepCollectionEquality().hash(patternsData),const DeepCollectionEquality().hash(packSlotsData));
+int get hashCode {
+  final _this = this as PackUploadRequest;
+  return Object.hash(runtimeType,_this.packData,const DeepCollectionEquality().hash(_this.samplesData),const DeepCollectionEquality().hash(_this.presetsData),_this.wavetableData,const DeepCollectionEquality().hash(_this.patternsData),const DeepCollectionEquality().hash(_this.packSlotsData));
+}
 
 @override
 String toString() {
-  return 'PackUploadRequest(packData: $packData, samplesData: $samplesData, presetsData: $presetsData, wavetableData: $wavetableData, patternsData: $patternsData, packSlotsData: $packSlotsData)';
+  final _this = this as PackUploadRequest;
+  return 'PackUploadRequest(packData: ${_this.packData}, samplesData: ${_this.samplesData}, presetsData: ${_this.presetsData}, wavetableData: ${_this.wavetableData}, patternsData: ${_this.patternsData}, packSlotsData: ${_this.packSlotsData})';
 }
 
 
@@ -65,7 +71,7 @@ class _$PackUploadRequestCopyWithImpl<$Res>
 /// Create a copy of PackUploadRequest
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? packData = null,Object? samplesData = null,Object? presetsData = null,Object? wavetableData = freezed,Object? patternsData = null,Object? packSlotsData = null,}) {
-  return _then(_self.copyWith(
+  return _then(PackUploadRequest(
 packData: null == packData ? _self.packData : packData // ignore: cast_nullable_to_non_nullable
 as PackUploadPack,samplesData: null == samplesData ? _self.samplesData : samplesData // ignore: cast_nullable_to_non_nullable
 as List<PackUploadSample>,presetsData: null == presetsData ? _self.presetsData : presetsData // ignore: cast_nullable_to_non_nullable
@@ -234,7 +240,7 @@ return $default(_that.packData,_that.samplesData,_that.presetsData,_that.wavetab
 @JsonSerializable(createFactory: false)
 
 class _PackUploadRequest implements PackUploadRequest {
-  const _PackUploadRequest({required this.packData, final  List<PackUploadSample> samplesData = const [], final  List<PackUploadPreset> presetsData = const [], this.wavetableData, final  List<PackUploadPattern> patternsData = const [], final  List<PackUploadSlot> packSlotsData = const []}): _samplesData = samplesData,_presetsData = presetsData,_patternsData = patternsData,_packSlotsData = packSlotsData;
+  const _PackUploadRequest({required this.packData,  List<PackUploadSample> samplesData = const [],  List<PackUploadPreset> presetsData = const [], this.wavetableData,  List<PackUploadPattern> patternsData = const [],  List<PackUploadSlot> packSlotsData = const []}): _samplesData = samplesData,_presetsData = presetsData,_patternsData = patternsData,_packSlotsData = packSlotsData;
   
 
 @override final  PackUploadPack packData;
@@ -281,16 +287,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackUploadRequest&&(identical(other.packData, packData) || other.packData == packData)&&const DeepCollectionEquality().equals(other._samplesData, _samplesData)&&const DeepCollectionEquality().equals(other._presetsData, _presetsData)&&(identical(other.wavetableData, wavetableData) || other.wavetableData == wavetableData)&&const DeepCollectionEquality().equals(other._patternsData, _patternsData)&&const DeepCollectionEquality().equals(other._packSlotsData, _packSlotsData));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackUploadRequest&&(identical(other.packData, packData) || other.packData == packData)&&const DeepCollectionEquality().equals(other.samplesData, _samplesData)&&const DeepCollectionEquality().equals(other.presetsData, _presetsData)&&(identical(other.wavetableData, wavetableData) || other.wavetableData == wavetableData)&&const DeepCollectionEquality().equals(other.patternsData, _patternsData)&&const DeepCollectionEquality().equals(other.packSlotsData, _packSlotsData));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,packData,const DeepCollectionEquality().hash(_samplesData),const DeepCollectionEquality().hash(_presetsData),wavetableData,const DeepCollectionEquality().hash(_patternsData),const DeepCollectionEquality().hash(_packSlotsData));
+int get hashCode {
+    return Object.hash(runtimeType,packData,const DeepCollectionEquality().hash(_samplesData),const DeepCollectionEquality().hash(_presetsData),wavetableData,const DeepCollectionEquality().hash(_patternsData),const DeepCollectionEquality().hash(_packSlotsData));
+}
 
 @override
 String toString() {
-  return 'PackUploadRequest(packData: $packData, samplesData: $samplesData, presetsData: $presetsData, wavetableData: $wavetableData, patternsData: $patternsData, packSlotsData: $packSlotsData)';
+    return 'PackUploadRequest(packData: $packData, samplesData: $samplesData, presetsData: $presetsData, wavetableData: $wavetableData, patternsData: $patternsData, packSlotsData: $packSlotsData)';
 }
 
 
@@ -370,16 +378,21 @@ $PackUploadPackCopyWith<PackUploadPack> get copyWith => _$PackUploadPackCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackUploadPack&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.isPublic, isPublic) || other.isPublic == isPublic)&&(identical(other.youtubeUrl, youtubeUrl) || other.youtubeUrl == youtubeUrl)&&(identical(other.contentHash, contentHash) || other.contentHash == contentHash));
+  final _this = this as PackUploadPack;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackUploadPack&&(identical(other.userId, _this.userId) || other.userId == _this.userId)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.isPublic, _this.isPublic) || other.isPublic == _this.isPublic)&&(identical(other.youtubeUrl, _this.youtubeUrl) || other.youtubeUrl == _this.youtubeUrl)&&(identical(other.contentHash, _this.contentHash) || other.contentHash == _this.contentHash));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,userId,name,description,isPublic,youtubeUrl,contentHash);
+int get hashCode {
+  final _this = this as PackUploadPack;
+  return Object.hash(runtimeType,_this.userId,_this.name,_this.description,_this.isPublic,_this.youtubeUrl,_this.contentHash);
+}
 
 @override
 String toString() {
-  return 'PackUploadPack(userId: $userId, name: $name, description: $description, isPublic: $isPublic, youtubeUrl: $youtubeUrl, contentHash: $contentHash)';
+  final _this = this as PackUploadPack;
+  return 'PackUploadPack(userId: ${_this.userId}, name: ${_this.name}, description: ${_this.description}, isPublic: ${_this.isPublic}, youtubeUrl: ${_this.youtubeUrl}, contentHash: ${_this.contentHash})';
 }
 
 
@@ -408,7 +421,7 @@ class _$PackUploadPackCopyWithImpl<$Res>
 /// Create a copy of PackUploadPack
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? userId = null,Object? name = null,Object? description = null,Object? isPublic = null,Object? youtubeUrl = null,Object? contentHash = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(PackUploadPack(
 userId: null == userId ? _self.userId : userId // ignore: cast_nullable_to_non_nullable
 as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String,description: null == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
@@ -579,16 +592,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackUploadPack&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.isPublic, isPublic) || other.isPublic == isPublic)&&(identical(other.youtubeUrl, youtubeUrl) || other.youtubeUrl == youtubeUrl)&&(identical(other.contentHash, contentHash) || other.contentHash == contentHash));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackUploadPack&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.isPublic, isPublic) || other.isPublic == isPublic)&&(identical(other.youtubeUrl, youtubeUrl) || other.youtubeUrl == youtubeUrl)&&(identical(other.contentHash, contentHash) || other.contentHash == contentHash));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,userId,name,description,isPublic,youtubeUrl,contentHash);
+int get hashCode {
+    return Object.hash(runtimeType,userId,name,description,isPublic,youtubeUrl,contentHash);
+}
 
 @override
 String toString() {
-  return 'PackUploadPack(userId: $userId, name: $name, description: $description, isPublic: $isPublic, youtubeUrl: $youtubeUrl, contentHash: $contentHash)';
+    return 'PackUploadPack(userId: $userId, name: $name, description: $description, isPublic: $isPublic, youtubeUrl: $youtubeUrl, contentHash: $contentHash)';
 }
 
 
@@ -647,16 +662,21 @@ $PackUploadSampleCopyWith<PackUploadSample> get copyWith => _$PackUploadSampleCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackUploadSample&&(identical(other.slotIndex, slotIndex) || other.slotIndex == slotIndex)&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.name, name) || other.name == name)&&(identical(other.filePath, filePath) || other.filePath == filePath)&&(identical(other.pcmFilePath, pcmFilePath) || other.pcmFilePath == pcmFilePath)&&(identical(other.description, description) || other.description == description)&&(identical(other.isPublic, isPublic) || other.isPublic == isPublic)&&const DeepCollectionEquality().equals(other.slicePoints, slicePoints)&&(identical(other.baseNote, baseNote) || other.baseNote == baseNote)&&(identical(other.fineTune, fineTune) || other.fineTune == fineTune)&&(identical(other.pitched, pitched) || other.pitched == pitched)&&const DeepCollectionEquality().equals(other.sliceNotes, sliceNotes)&&(identical(other.loopMode, loopMode) || other.loopMode == loopMode)&&(identical(other.contentHash, contentHash) || other.contentHash == contentHash)&&(identical(other.existingId, existingId) || other.existingId == existingId));
+  final _this = this as PackUploadSample;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackUploadSample&&(identical(other.slotIndex, _this.slotIndex) || other.slotIndex == _this.slotIndex)&&(identical(other.userId, _this.userId) || other.userId == _this.userId)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.filePath, _this.filePath) || other.filePath == _this.filePath)&&(identical(other.pcmFilePath, _this.pcmFilePath) || other.pcmFilePath == _this.pcmFilePath)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.isPublic, _this.isPublic) || other.isPublic == _this.isPublic)&&const DeepCollectionEquality().equals(other.slicePoints, _this.slicePoints)&&(identical(other.baseNote, _this.baseNote) || other.baseNote == _this.baseNote)&&(identical(other.fineTune, _this.fineTune) || other.fineTune == _this.fineTune)&&(identical(other.pitched, _this.pitched) || other.pitched == _this.pitched)&&const DeepCollectionEquality().equals(other.sliceNotes, _this.sliceNotes)&&(identical(other.loopMode, _this.loopMode) || other.loopMode == _this.loopMode)&&(identical(other.contentHash, _this.contentHash) || other.contentHash == _this.contentHash)&&(identical(other.existingId, _this.existingId) || other.existingId == _this.existingId));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,slotIndex,userId,name,filePath,pcmFilePath,description,isPublic,const DeepCollectionEquality().hash(slicePoints),baseNote,fineTune,pitched,const DeepCollectionEquality().hash(sliceNotes),loopMode,contentHash,existingId);
+int get hashCode {
+  final _this = this as PackUploadSample;
+  return Object.hash(runtimeType,_this.slotIndex,_this.userId,_this.name,_this.filePath,_this.pcmFilePath,_this.description,_this.isPublic,const DeepCollectionEquality().hash(_this.slicePoints),_this.baseNote,_this.fineTune,_this.pitched,const DeepCollectionEquality().hash(_this.sliceNotes),_this.loopMode,_this.contentHash,_this.existingId);
+}
 
 @override
 String toString() {
-  return 'PackUploadSample(slotIndex: $slotIndex, userId: $userId, name: $name, filePath: $filePath, pcmFilePath: $pcmFilePath, description: $description, isPublic: $isPublic, slicePoints: $slicePoints, baseNote: $baseNote, fineTune: $fineTune, pitched: $pitched, sliceNotes: $sliceNotes, loopMode: $loopMode, contentHash: $contentHash, existingId: $existingId)';
+  final _this = this as PackUploadSample;
+  return 'PackUploadSample(slotIndex: ${_this.slotIndex}, userId: ${_this.userId}, name: ${_this.name}, filePath: ${_this.filePath}, pcmFilePath: ${_this.pcmFilePath}, description: ${_this.description}, isPublic: ${_this.isPublic}, slicePoints: ${_this.slicePoints}, baseNote: ${_this.baseNote}, fineTune: ${_this.fineTune}, pitched: ${_this.pitched}, sliceNotes: ${_this.sliceNotes}, loopMode: ${_this.loopMode}, contentHash: ${_this.contentHash}, existingId: ${_this.existingId})';
 }
 
 
@@ -685,7 +705,7 @@ class _$PackUploadSampleCopyWithImpl<$Res>
 /// Create a copy of PackUploadSample
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? slotIndex = null,Object? userId = null,Object? name = null,Object? filePath = null,Object? pcmFilePath = null,Object? description = null,Object? isPublic = null,Object? slicePoints = null,Object? baseNote = null,Object? fineTune = null,Object? pitched = null,Object? sliceNotes = null,Object? loopMode = null,Object? contentHash = freezed,Object? existingId = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(PackUploadSample(
 slotIndex: null == slotIndex ? _self.slotIndex : slotIndex // ignore: cast_nullable_to_non_nullable
 as int,userId: null == userId ? _self.userId : userId // ignore: cast_nullable_to_non_nullable
 as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
@@ -842,7 +862,7 @@ return $default(_that.slotIndex,_that.userId,_that.name,_that.filePath,_that.pcm
 @JsonSerializable(createFactory: false)
 
 class _PackUploadSample implements PackUploadSample {
-  const _PackUploadSample({required this.slotIndex, required this.userId, required this.name, required this.filePath, required this.pcmFilePath, this.description = '', this.isPublic = false, final  List<double> slicePoints = const [], this.baseNote = 60, this.fineTune = 0, this.pitched = false, final  List<int> sliceNotes = const [], this.loopMode = 0, this.contentHash, this.existingId}): _slicePoints = slicePoints,_sliceNotes = sliceNotes;
+  const _PackUploadSample({required this.slotIndex, required this.userId, required this.name, required this.filePath, required this.pcmFilePath, this.description = '', this.isPublic = false,  List<double> slicePoints = const [], this.baseNote = 60, this.fineTune = 0, this.pitched = false,  List<int> sliceNotes = const [], this.loopMode = 0, this.contentHash, this.existingId}): _slicePoints = slicePoints,_sliceNotes = sliceNotes;
   
 
 @override final  int slotIndex;
@@ -886,16 +906,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackUploadSample&&(identical(other.slotIndex, slotIndex) || other.slotIndex == slotIndex)&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.name, name) || other.name == name)&&(identical(other.filePath, filePath) || other.filePath == filePath)&&(identical(other.pcmFilePath, pcmFilePath) || other.pcmFilePath == pcmFilePath)&&(identical(other.description, description) || other.description == description)&&(identical(other.isPublic, isPublic) || other.isPublic == isPublic)&&const DeepCollectionEquality().equals(other._slicePoints, _slicePoints)&&(identical(other.baseNote, baseNote) || other.baseNote == baseNote)&&(identical(other.fineTune, fineTune) || other.fineTune == fineTune)&&(identical(other.pitched, pitched) || other.pitched == pitched)&&const DeepCollectionEquality().equals(other._sliceNotes, _sliceNotes)&&(identical(other.loopMode, loopMode) || other.loopMode == loopMode)&&(identical(other.contentHash, contentHash) || other.contentHash == contentHash)&&(identical(other.existingId, existingId) || other.existingId == existingId));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackUploadSample&&(identical(other.slotIndex, slotIndex) || other.slotIndex == slotIndex)&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.name, name) || other.name == name)&&(identical(other.filePath, filePath) || other.filePath == filePath)&&(identical(other.pcmFilePath, pcmFilePath) || other.pcmFilePath == pcmFilePath)&&(identical(other.description, description) || other.description == description)&&(identical(other.isPublic, isPublic) || other.isPublic == isPublic)&&const DeepCollectionEquality().equals(other.slicePoints, _slicePoints)&&(identical(other.baseNote, baseNote) || other.baseNote == baseNote)&&(identical(other.fineTune, fineTune) || other.fineTune == fineTune)&&(identical(other.pitched, pitched) || other.pitched == pitched)&&const DeepCollectionEquality().equals(other.sliceNotes, _sliceNotes)&&(identical(other.loopMode, loopMode) || other.loopMode == loopMode)&&(identical(other.contentHash, contentHash) || other.contentHash == contentHash)&&(identical(other.existingId, existingId) || other.existingId == existingId));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,slotIndex,userId,name,filePath,pcmFilePath,description,isPublic,const DeepCollectionEquality().hash(_slicePoints),baseNote,fineTune,pitched,const DeepCollectionEquality().hash(_sliceNotes),loopMode,contentHash,existingId);
+int get hashCode {
+    return Object.hash(runtimeType,slotIndex,userId,name,filePath,pcmFilePath,description,isPublic,const DeepCollectionEquality().hash(_slicePoints),baseNote,fineTune,pitched,const DeepCollectionEquality().hash(_sliceNotes),loopMode,contentHash,existingId);
+}
 
 @override
 String toString() {
-  return 'PackUploadSample(slotIndex: $slotIndex, userId: $userId, name: $name, filePath: $filePath, pcmFilePath: $pcmFilePath, description: $description, isPublic: $isPublic, slicePoints: $slicePoints, baseNote: $baseNote, fineTune: $fineTune, pitched: $pitched, sliceNotes: $sliceNotes, loopMode: $loopMode, contentHash: $contentHash, existingId: $existingId)';
+    return 'PackUploadSample(slotIndex: $slotIndex, userId: $userId, name: $name, filePath: $filePath, pcmFilePath: $pcmFilePath, description: $description, isPublic: $isPublic, slicePoints: $slicePoints, baseNote: $baseNote, fineTune: $fineTune, pitched: $pitched, sliceNotes: $sliceNotes, loopMode: $loopMode, contentHash: $contentHash, existingId: $existingId)';
 }
 
 
@@ -963,16 +985,21 @@ $PackUploadPresetCopyWith<PackUploadPreset> get copyWith => _$PackUploadPresetCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackUploadPreset&&(identical(other.slotIndex, slotIndex) || other.slotIndex == slotIndex)&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.name, name) || other.name == name)&&(identical(other.category, category) || other.category == category)&&(identical(other.presetData, presetData) || other.presetData == presetData)&&(identical(other.description, description) || other.description == description)&&(identical(other.isPublic, isPublic) || other.isPublic == isPublic)&&(identical(other.contentHash, contentHash) || other.contentHash == contentHash)&&(identical(other.existingId, existingId) || other.existingId == existingId)&&(identical(other.sampleSlotIndex, sampleSlotIndex) || other.sampleSlotIndex == sampleSlotIndex));
+  final _this = this as PackUploadPreset;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackUploadPreset&&(identical(other.slotIndex, _this.slotIndex) || other.slotIndex == _this.slotIndex)&&(identical(other.userId, _this.userId) || other.userId == _this.userId)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.category, _this.category) || other.category == _this.category)&&(identical(other.presetData, _this.presetData) || other.presetData == _this.presetData)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.isPublic, _this.isPublic) || other.isPublic == _this.isPublic)&&(identical(other.contentHash, _this.contentHash) || other.contentHash == _this.contentHash)&&(identical(other.existingId, _this.existingId) || other.existingId == _this.existingId)&&(identical(other.sampleSlotIndex, _this.sampleSlotIndex) || other.sampleSlotIndex == _this.sampleSlotIndex));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,slotIndex,userId,name,category,presetData,description,isPublic,contentHash,existingId,sampleSlotIndex);
+int get hashCode {
+  final _this = this as PackUploadPreset;
+  return Object.hash(runtimeType,_this.slotIndex,_this.userId,_this.name,_this.category,_this.presetData,_this.description,_this.isPublic,_this.contentHash,_this.existingId,_this.sampleSlotIndex);
+}
 
 @override
 String toString() {
-  return 'PackUploadPreset(slotIndex: $slotIndex, userId: $userId, name: $name, category: $category, presetData: $presetData, description: $description, isPublic: $isPublic, contentHash: $contentHash, existingId: $existingId, sampleSlotIndex: $sampleSlotIndex)';
+  final _this = this as PackUploadPreset;
+  return 'PackUploadPreset(slotIndex: ${_this.slotIndex}, userId: ${_this.userId}, name: ${_this.name}, category: ${_this.category}, presetData: ${_this.presetData}, description: ${_this.description}, isPublic: ${_this.isPublic}, contentHash: ${_this.contentHash}, existingId: ${_this.existingId}, sampleSlotIndex: ${_this.sampleSlotIndex})';
 }
 
 
@@ -1001,7 +1028,7 @@ class _$PackUploadPresetCopyWithImpl<$Res>
 /// Create a copy of PackUploadPreset
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? slotIndex = null,Object? userId = null,Object? name = null,Object? category = null,Object? presetData = null,Object? description = null,Object? isPublic = null,Object? contentHash = freezed,Object? existingId = freezed,Object? sampleSlotIndex = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(PackUploadPreset(
 slotIndex: null == slotIndex ? _self.slotIndex : slotIndex // ignore: cast_nullable_to_non_nullable
 as int,userId: null == userId ? _self.userId : userId // ignore: cast_nullable_to_non_nullable
 as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
@@ -1180,16 +1207,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackUploadPreset&&(identical(other.slotIndex, slotIndex) || other.slotIndex == slotIndex)&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.name, name) || other.name == name)&&(identical(other.category, category) || other.category == category)&&(identical(other.presetData, presetData) || other.presetData == presetData)&&(identical(other.description, description) || other.description == description)&&(identical(other.isPublic, isPublic) || other.isPublic == isPublic)&&(identical(other.contentHash, contentHash) || other.contentHash == contentHash)&&(identical(other.existingId, existingId) || other.existingId == existingId)&&(identical(other.sampleSlotIndex, sampleSlotIndex) || other.sampleSlotIndex == sampleSlotIndex));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackUploadPreset&&(identical(other.slotIndex, slotIndex) || other.slotIndex == slotIndex)&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.name, name) || other.name == name)&&(identical(other.category, category) || other.category == category)&&(identical(other.presetData, presetData) || other.presetData == presetData)&&(identical(other.description, description) || other.description == description)&&(identical(other.isPublic, isPublic) || other.isPublic == isPublic)&&(identical(other.contentHash, contentHash) || other.contentHash == contentHash)&&(identical(other.existingId, existingId) || other.existingId == existingId)&&(identical(other.sampleSlotIndex, sampleSlotIndex) || other.sampleSlotIndex == sampleSlotIndex));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,slotIndex,userId,name,category,presetData,description,isPublic,contentHash,existingId,sampleSlotIndex);
+int get hashCode {
+    return Object.hash(runtimeType,slotIndex,userId,name,category,presetData,description,isPublic,contentHash,existingId,sampleSlotIndex);
+}
 
 @override
 String toString() {
-  return 'PackUploadPreset(slotIndex: $slotIndex, userId: $userId, name: $name, category: $category, presetData: $presetData, description: $description, isPublic: $isPublic, contentHash: $contentHash, existingId: $existingId, sampleSlotIndex: $sampleSlotIndex)';
+    return 'PackUploadPreset(slotIndex: $slotIndex, userId: $userId, name: $name, category: $category, presetData: $presetData, description: $description, isPublic: $isPublic, contentHash: $contentHash, existingId: $existingId, sampleSlotIndex: $sampleSlotIndex)';
 }
 
 
@@ -1252,16 +1281,21 @@ $PackUploadWavetableCopyWith<PackUploadWavetable> get copyWith => _$PackUploadWa
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackUploadWavetable&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.name, name) || other.name == name)&&(identical(other.filePath, filePath) || other.filePath == filePath)&&(identical(other.description, description) || other.description == description)&&(identical(other.isPublic, isPublic) || other.isPublic == isPublic)&&(identical(other.contentHash, contentHash) || other.contentHash == contentHash)&&(identical(other.existingId, existingId) || other.existingId == existingId));
+  final _this = this as PackUploadWavetable;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackUploadWavetable&&(identical(other.userId, _this.userId) || other.userId == _this.userId)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.filePath, _this.filePath) || other.filePath == _this.filePath)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.isPublic, _this.isPublic) || other.isPublic == _this.isPublic)&&(identical(other.contentHash, _this.contentHash) || other.contentHash == _this.contentHash)&&(identical(other.existingId, _this.existingId) || other.existingId == _this.existingId));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,userId,name,filePath,description,isPublic,contentHash,existingId);
+int get hashCode {
+  final _this = this as PackUploadWavetable;
+  return Object.hash(runtimeType,_this.userId,_this.name,_this.filePath,_this.description,_this.isPublic,_this.contentHash,_this.existingId);
+}
 
 @override
 String toString() {
-  return 'PackUploadWavetable(userId: $userId, name: $name, filePath: $filePath, description: $description, isPublic: $isPublic, contentHash: $contentHash, existingId: $existingId)';
+  final _this = this as PackUploadWavetable;
+  return 'PackUploadWavetable(userId: ${_this.userId}, name: ${_this.name}, filePath: ${_this.filePath}, description: ${_this.description}, isPublic: ${_this.isPublic}, contentHash: ${_this.contentHash}, existingId: ${_this.existingId})';
 }
 
 
@@ -1290,7 +1324,7 @@ class _$PackUploadWavetableCopyWithImpl<$Res>
 /// Create a copy of PackUploadWavetable
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? userId = null,Object? name = null,Object? filePath = null,Object? description = null,Object? isPublic = null,Object? contentHash = freezed,Object? existingId = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(PackUploadWavetable(
 userId: null == userId ? _self.userId : userId // ignore: cast_nullable_to_non_nullable
 as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String,filePath: null == filePath ? _self.filePath : filePath // ignore: cast_nullable_to_non_nullable
@@ -1463,16 +1497,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackUploadWavetable&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.name, name) || other.name == name)&&(identical(other.filePath, filePath) || other.filePath == filePath)&&(identical(other.description, description) || other.description == description)&&(identical(other.isPublic, isPublic) || other.isPublic == isPublic)&&(identical(other.contentHash, contentHash) || other.contentHash == contentHash)&&(identical(other.existingId, existingId) || other.existingId == existingId));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackUploadWavetable&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.name, name) || other.name == name)&&(identical(other.filePath, filePath) || other.filePath == filePath)&&(identical(other.description, description) || other.description == description)&&(identical(other.isPublic, isPublic) || other.isPublic == isPublic)&&(identical(other.contentHash, contentHash) || other.contentHash == contentHash)&&(identical(other.existingId, existingId) || other.existingId == existingId));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,userId,name,filePath,description,isPublic,contentHash,existingId);
+int get hashCode {
+    return Object.hash(runtimeType,userId,name,filePath,description,isPublic,contentHash,existingId);
+}
 
 @override
 String toString() {
-  return 'PackUploadWavetable(userId: $userId, name: $name, filePath: $filePath, description: $description, isPublic: $isPublic, contentHash: $contentHash, existingId: $existingId)';
+    return 'PackUploadWavetable(userId: $userId, name: $name, filePath: $filePath, description: $description, isPublic: $isPublic, contentHash: $contentHash, existingId: $existingId)';
 }
 
 
@@ -1532,16 +1568,21 @@ $PackUploadPatternCopyWith<PackUploadPattern> get copyWith => _$PackUploadPatter
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackUploadPattern&&(identical(other.patternIndex, patternIndex) || other.patternIndex == patternIndex)&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.name, name) || other.name == name)&&(identical(other.filePath, filePath) || other.filePath == filePath)&&(identical(other.description, description) || other.description == description)&&(identical(other.isPublic, isPublic) || other.isPublic == isPublic)&&(identical(other.contentHash, contentHash) || other.contentHash == contentHash)&&(identical(other.existingId, existingId) || other.existingId == existingId));
+  final _this = this as PackUploadPattern;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackUploadPattern&&(identical(other.patternIndex, _this.patternIndex) || other.patternIndex == _this.patternIndex)&&(identical(other.userId, _this.userId) || other.userId == _this.userId)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.filePath, _this.filePath) || other.filePath == _this.filePath)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.isPublic, _this.isPublic) || other.isPublic == _this.isPublic)&&(identical(other.contentHash, _this.contentHash) || other.contentHash == _this.contentHash)&&(identical(other.existingId, _this.existingId) || other.existingId == _this.existingId));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,patternIndex,userId,name,filePath,description,isPublic,contentHash,existingId);
+int get hashCode {
+  final _this = this as PackUploadPattern;
+  return Object.hash(runtimeType,_this.patternIndex,_this.userId,_this.name,_this.filePath,_this.description,_this.isPublic,_this.contentHash,_this.existingId);
+}
 
 @override
 String toString() {
-  return 'PackUploadPattern(patternIndex: $patternIndex, userId: $userId, name: $name, filePath: $filePath, description: $description, isPublic: $isPublic, contentHash: $contentHash, existingId: $existingId)';
+  final _this = this as PackUploadPattern;
+  return 'PackUploadPattern(patternIndex: ${_this.patternIndex}, userId: ${_this.userId}, name: ${_this.name}, filePath: ${_this.filePath}, description: ${_this.description}, isPublic: ${_this.isPublic}, contentHash: ${_this.contentHash}, existingId: ${_this.existingId})';
 }
 
 
@@ -1570,7 +1611,7 @@ class _$PackUploadPatternCopyWithImpl<$Res>
 /// Create a copy of PackUploadPattern
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? patternIndex = null,Object? userId = null,Object? name = null,Object? filePath = null,Object? description = null,Object? isPublic = null,Object? contentHash = freezed,Object? existingId = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(PackUploadPattern(
 patternIndex: null == patternIndex ? _self.patternIndex : patternIndex // ignore: cast_nullable_to_non_nullable
 as int,userId: null == userId ? _self.userId : userId // ignore: cast_nullable_to_non_nullable
 as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
@@ -1745,16 +1786,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackUploadPattern&&(identical(other.patternIndex, patternIndex) || other.patternIndex == patternIndex)&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.name, name) || other.name == name)&&(identical(other.filePath, filePath) || other.filePath == filePath)&&(identical(other.description, description) || other.description == description)&&(identical(other.isPublic, isPublic) || other.isPublic == isPublic)&&(identical(other.contentHash, contentHash) || other.contentHash == contentHash)&&(identical(other.existingId, existingId) || other.existingId == existingId));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackUploadPattern&&(identical(other.patternIndex, patternIndex) || other.patternIndex == patternIndex)&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.name, name) || other.name == name)&&(identical(other.filePath, filePath) || other.filePath == filePath)&&(identical(other.description, description) || other.description == description)&&(identical(other.isPublic, isPublic) || other.isPublic == isPublic)&&(identical(other.contentHash, contentHash) || other.contentHash == contentHash)&&(identical(other.existingId, existingId) || other.existingId == existingId));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,patternIndex,userId,name,filePath,description,isPublic,contentHash,existingId);
+int get hashCode {
+    return Object.hash(runtimeType,patternIndex,userId,name,filePath,description,isPublic,contentHash,existingId);
+}
 
 @override
 String toString() {
-  return 'PackUploadPattern(patternIndex: $patternIndex, userId: $userId, name: $name, filePath: $filePath, description: $description, isPublic: $isPublic, contentHash: $contentHash, existingId: $existingId)';
+    return 'PackUploadPattern(patternIndex: $patternIndex, userId: $userId, name: $name, filePath: $filePath, description: $description, isPublic: $isPublic, contentHash: $contentHash, existingId: $existingId)';
 }
 
 
@@ -1815,16 +1858,21 @@ $PackUploadSlotCopyWith<PackUploadSlot> get copyWith => _$PackUploadSlotCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackUploadSlot&&(identical(other.slotNumber, slotNumber) || other.slotNumber == slotNumber)&&(identical(other.presetSlotIndex, presetSlotIndex) || other.presetSlotIndex == presetSlotIndex)&&(identical(other.sampleSlotIndex, sampleSlotIndex) || other.sampleSlotIndex == sampleSlotIndex)&&(identical(other.patternIndex, patternIndex) || other.patternIndex == patternIndex));
+  final _this = this as PackUploadSlot;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackUploadSlot&&(identical(other.slotNumber, _this.slotNumber) || other.slotNumber == _this.slotNumber)&&(identical(other.presetSlotIndex, _this.presetSlotIndex) || other.presetSlotIndex == _this.presetSlotIndex)&&(identical(other.sampleSlotIndex, _this.sampleSlotIndex) || other.sampleSlotIndex == _this.sampleSlotIndex)&&(identical(other.patternIndex, _this.patternIndex) || other.patternIndex == _this.patternIndex));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,slotNumber,presetSlotIndex,sampleSlotIndex,patternIndex);
+int get hashCode {
+  final _this = this as PackUploadSlot;
+  return Object.hash(runtimeType,_this.slotNumber,_this.presetSlotIndex,_this.sampleSlotIndex,_this.patternIndex);
+}
 
 @override
 String toString() {
-  return 'PackUploadSlot(slotNumber: $slotNumber, presetSlotIndex: $presetSlotIndex, sampleSlotIndex: $sampleSlotIndex, patternIndex: $patternIndex)';
+  final _this = this as PackUploadSlot;
+  return 'PackUploadSlot(slotNumber: ${_this.slotNumber}, presetSlotIndex: ${_this.presetSlotIndex}, sampleSlotIndex: ${_this.sampleSlotIndex}, patternIndex: ${_this.patternIndex})';
 }
 
 
@@ -1853,7 +1901,7 @@ class _$PackUploadSlotCopyWithImpl<$Res>
 /// Create a copy of PackUploadSlot
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? slotNumber = null,Object? presetSlotIndex = freezed,Object? sampleSlotIndex = freezed,Object? patternIndex = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(PackUploadSlot(
 slotNumber: null == slotNumber ? _self.slotNumber : slotNumber // ignore: cast_nullable_to_non_nullable
 as int,presetSlotIndex: freezed == presetSlotIndex ? _self.presetSlotIndex : presetSlotIndex // ignore: cast_nullable_to_non_nullable
 as int?,sampleSlotIndex: freezed == sampleSlotIndex ? _self.sampleSlotIndex : sampleSlotIndex // ignore: cast_nullable_to_non_nullable
@@ -2020,16 +2068,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackUploadSlot&&(identical(other.slotNumber, slotNumber) || other.slotNumber == slotNumber)&&(identical(other.presetSlotIndex, presetSlotIndex) || other.presetSlotIndex == presetSlotIndex)&&(identical(other.sampleSlotIndex, sampleSlotIndex) || other.sampleSlotIndex == sampleSlotIndex)&&(identical(other.patternIndex, patternIndex) || other.patternIndex == patternIndex));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackUploadSlot&&(identical(other.slotNumber, slotNumber) || other.slotNumber == slotNumber)&&(identical(other.presetSlotIndex, presetSlotIndex) || other.presetSlotIndex == presetSlotIndex)&&(identical(other.sampleSlotIndex, sampleSlotIndex) || other.sampleSlotIndex == sampleSlotIndex)&&(identical(other.patternIndex, patternIndex) || other.patternIndex == patternIndex));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,slotNumber,presetSlotIndex,sampleSlotIndex,patternIndex);
+int get hashCode {
+    return Object.hash(runtimeType,slotNumber,presetSlotIndex,sampleSlotIndex,patternIndex);
+}
 
 @override
 String toString() {
-  return 'PackUploadSlot(slotNumber: $slotNumber, presetSlotIndex: $presetSlotIndex, sampleSlotIndex: $sampleSlotIndex, patternIndex: $patternIndex)';
+    return 'PackUploadSlot(slotNumber: $slotNumber, presetSlotIndex: $presetSlotIndex, sampleSlotIndex: $sampleSlotIndex, patternIndex: $patternIndex)';
 }
 
 
